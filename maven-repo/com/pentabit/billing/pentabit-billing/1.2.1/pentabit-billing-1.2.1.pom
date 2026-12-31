@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.pentabit.billing</groupId>
+  <artifactId>pentabit-billing</artifactId>
+  <version>1.2.1</version>
+  <packaging>aar</packaging>
+  <name>Pentabit Billing</name>
+  <description>In-app purchases and subscriptions for Google Play and the Amazon Appstore.</description>
+  <dependencies>
+    <dependency>
+      <groupId>com.android.billingclient</groupId>
+      <artifactId>billing</artifactId>
+      <version>8.0.0</version>
+      <scope>runtime</scope>
+    </dependency>
+    <dependency>
+      <groupId>org.jetbrains.kotlinx</groupId>
+      <artifactId>kotlinx-coroutines-android</artifactId>
+      <version>1.10.2</version>
+      <scope>runtime</scope>
+    </dependency>
+  </dependencies>
+</project>
